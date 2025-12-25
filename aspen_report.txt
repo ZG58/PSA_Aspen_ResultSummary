@@ -1,0 +1,90 @@
+Material and Energy Balance Closure
+===================================
+
+  Overall Material and Energy
+  ---------------------------
+  Total material in: 14.538261708213 kmol
+  Total material out: 14.5361168926947 kmol
+  Total material closure (in/out): 100.014755078912 %
+
+  Total CO in: 2.25164926568493 kmol
+  Total CO out: 2.25775708600889 kmol
+  Total CO closure (in/out): 99.7294739827498 %
+
+  Total CO2 in: 7.1389307509497 kmol
+  Total CO2 out: 7.11737929163409 kmol
+  Total CO2 closure (in/out): 100.302800489233 %
+
+  Total H2 in: 5.14768169161438 kmol
+  Total H2 out: 5.16098051273572 kmol
+  Total H2 closure (in/out): 99.7423198733551 %
+
+  Total energy in: -3058.0427890733 MJ
+  Total energy out: -3053.06909891628 MJ
+  Total energy loss: 80.4993160269565 MJ
+
+  Last Cycle Material and Energy
+  ------------------------------
+  Last cycle material in: 8.48169625654023E-02 kmol
+  Last cycle material out: 8.51093138341934E-02 kmol
+  Last cycle material closure (in/out): 99.6564990885009 %
+
+  Last cycle CO in: 1.27225443847816E-02 kmol
+  Last cycle CO out: 1.27425663855342E-02 kmol
+  Last cycle CO closure (in/out): 99.8428730905004 %
+
+  Last cycle CO2 in: 4.24084812827011E-02 kmol
+  Last cycle CO2 out: 4.25419010108222E-02 kmol
+  Last cycle CO2 closure (in/out): 99.6863804274117 %
+
+  Last cycle H2 in: 2.96859368979022E-02 kmol
+  Last cycle H2 out: 2.98248464378001E-02 kmol
+  Last cycle H2 closure (in/out): 99.5342489350695 %
+
+  Last cycle energy in: -18.0943843174968 MJ
+  Last cycle energy out: -18.1726495528275 MJ
+  Last cycle energy loss: 0.650346740277246 MJ
+
+
+Material Recovery Calculations
+==============================
+
+  Component Recovery For Unit WASTE wrt Unit FEED
+  -----------------------------------------------
+  Overall recovery of CO: 64.5505355568628%
+  Last cycle recovery of CO: 20.4390362906513%
+  Overall recovery of CO2: 8.44710621816426%
+  Last cycle recovery of CO2: 0.886814422933319%
+  Overall recovery of H2: 101.923560925829%
+  Last cycle recovery of H2: 99.1913478805634%
+
+  Component Recovery For Unit PROD wrt Unit FEED
+  ----------------------------------------------
+  Overall recovery of CO: 41.1252746390912%
+  Last cycle recovery of CO: 79.7183378960441%
+  Overall recovery of CO2: 91.4929840301487%
+  Last cycle recovery of CO2: 99.4277918163981%
+  Overall recovery of H2: 1.60348123757479%
+  Last cycle recovery of H2: 1.27658257544916%
+
+
+Mean Product Component Purity Calculations
+==========================================
+
+  Mean Product Component Purity For Unit WASTE
+  --------------------------------------------
+  Overall mean purity of CO: 19.5294502996232%
+  Last cycle mean purity of CO: 8.02029153706981%
+  Overall mean purity of CO2: 8.51876955216648%
+  Last cycle mean purity of CO2: 1.15995524610796%
+  Overall mean purity of H2: 71.9517801158255%
+  Last cycle mean purity of H2: 90.8197532167246%
+
+  Mean Product Component Purity For Unit PROD
+  -------------------------------------------
+  Overall mean purity of CO: 11.7553400142328%
+  Last cycle mean purity of CO: 19.249917841296%
+  Overall mean purity of CO2: 87.1751938137278%
+  Last cycle mean purity of CO2: 80.0308048781853%
+  Overall mean purity of H2: 1.06946617165033%
+  Last cycle mean purity of H2: 0.719277280508773%
